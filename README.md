@@ -123,15 +123,20 @@ streamlit run app.py
 
 ## Application Screenshots
 
-### Interactive Dashboard
-![Dashboard](screenshots/dashboard.png)
+### Main Dashboard
+![Dashboard](main_dashboard.png)
 
-### AI-Generated Insights
-![AI Insights](screenshots/ai-insights.png)
+### AI Insights
+![AI Insights](AI_Insights.png)
 
-### Natural Language SQL Assistant
-![SQL Chat](screenshots/sql-chat.png)
+### Chat With AI Agent
+![AI Chat](Chat_With_AI_Agent.png)
 
+### PDF Report
+![PDF Report](pdf_report.png)
+
+### Business Report and Email Support
+![Business Report](Business_report_Mail_support.png)
  Author
 **Om Hiwale**
 
