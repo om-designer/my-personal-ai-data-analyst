@@ -121,8 +121,18 @@ streamlit run app.py
 - More visualization options
 - Cloud deployment
 
- Author
+## Application Screenshots
 
+### Interactive Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### AI-Generated Insights
+![AI Insights](screenshots/ai-insights.png)
+
+### Natural Language SQL Assistant
+![SQL Chat](screenshots/sql-chat.png)
+
+ Author
 **Om Hiwale**
 
 GitHub: https://github.com/om-designer
